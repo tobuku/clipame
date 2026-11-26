@@ -1,3 +1,16 @@
 .gsc-credentials/
 *-old.html
 *-original.*
+
+# Added by web-dev department
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+# Credentials
+.env
+.env.*
+credentials.json
+token.json
+*.pem
+*.key
